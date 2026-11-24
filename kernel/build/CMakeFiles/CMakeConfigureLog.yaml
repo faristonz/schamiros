@@ -1,0 +1,2220 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+    searched_directories:
+      - "/home/farish/.deno/bin/uname"
+      - "/home/farish/.cargo/bin/uname"
+      - "/home/farish/.local/bin/uname"
+      - "/home/farish/bin/uname"
+      - "/usr/lib64/ccache/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "gcc.cmake:124 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CCACHE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ccache"
+    candidate_directories:
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/home/farish/.deno/bin/ccache"
+      - "/home/farish/.cargo/bin/ccache"
+      - "/home/farish/.local/bin/ccache"
+      - "/home/farish/bin/ccache"
+      - "/usr/lib64/ccache/ccache"
+      - "/usr/local/bin/ccache"
+    found: "/usr/bin/ccache"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:207 (message)"
+      - "CMakeLists.txt:11 (project)"
+    message: |
+      The target system is: Generic -  - seL4CPU
+      The host system is: Linux - 7.2.11-200.fc44.x86_64 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/home/farish/.deno/bin/ninja-build"
+      - "/home/farish/.deno/bin/ninja"
+      - "/home/farish/.deno/bin/samu"
+      - "/home/farish/.cargo/bin/ninja-build"
+      - "/home/farish/.cargo/bin/ninja"
+      - "/home/farish/.cargo/bin/samu"
+      - "/home/farish/.local/bin/ninja-build"
+      - "/home/farish/.local/bin/ninja"
+      - "/home/farish/.local/bin/samu"
+      - "/home/farish/bin/ninja-build"
+      - "/home/farish/bin/ninja"
+      - "/home/farish/bin/samu"
+      - "/usr/lib64/ccache/ninja-build"
+      - "/usr/lib64/ccache/ninja"
+      - "/usr/lib64/ccache/samu"
+      - "/usr/local/bin/ninja-build"
+      - "/usr/local/bin/ninja"
+      - "/usr/local/bin/samu"
+    found: "/usr/bin/ninja-build"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:115 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:67 (_cmake_find_compiler_path)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc"
+    candidate_directories:
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/home/farish/.deno/bin/gcc"
+      - "/home/farish/.cargo/bin/gcc"
+      - "/home/farish/.local/bin/gcc"
+      - "/home/farish/bin/gcc"
+    found: "/usr/lib64/ccache/gcc"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:11 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/lib64/ccache/gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/4.3.0/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/ar"
+      - "/home/farish/.deno/bin/ar"
+      - "/home/farish/.cargo/bin/ar"
+      - "/home/farish/.local/bin/ar"
+      - "/home/farish/bin/ar"
+      - "/usr/local/bin/ar"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/ranlib"
+      - "/home/farish/.deno/bin/ranlib"
+      - "/home/farish/.cargo/bin/ranlib"
+      - "/home/farish/.local/bin/ranlib"
+      - "/home/farish/bin/ranlib"
+      - "/usr/local/bin/ranlib"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/strip"
+      - "/home/farish/.deno/bin/strip"
+      - "/home/farish/.cargo/bin/strip"
+      - "/home/farish/.local/bin/strip"
+      - "/home/farish/bin/strip"
+      - "/usr/local/bin/strip"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/ld"
+      - "/home/farish/.deno/bin/ld"
+      - "/home/farish/.cargo/bin/ld"
+      - "/home/farish/.local/bin/ld"
+      - "/home/farish/bin/ld"
+      - "/usr/local/bin/ld"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/nm"
+      - "/home/farish/.deno/bin/nm"
+      - "/home/farish/.cargo/bin/nm"
+      - "/home/farish/.local/bin/nm"
+      - "/home/farish/bin/nm"
+      - "/usr/local/bin/nm"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/objdump"
+      - "/home/farish/.deno/bin/objdump"
+      - "/home/farish/.cargo/bin/objdump"
+      - "/home/farish/.local/bin/objdump"
+      - "/home/farish/bin/objdump"
+      - "/usr/local/bin/objdump"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/objcopy"
+      - "/home/farish/.deno/bin/objcopy"
+      - "/home/farish/.cargo/bin/objcopy"
+      - "/home/farish/.local/bin/objcopy"
+      - "/home/farish/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/readelf"
+      - "/home/farish/.deno/bin/readelf"
+      - "/home/farish/.cargo/bin/readelf"
+      - "/home/farish/.local/bin/readelf"
+      - "/home/farish/bin/readelf"
+      - "/usr/local/bin/readelf"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/dlltool"
+      - "/home/farish/.deno/bin/dlltool"
+      - "/home/farish/.cargo/bin/dlltool"
+      - "/home/farish/.local/bin/dlltool"
+      - "/home/farish/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/bin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/addr2line"
+      - "/home/farish/.deno/bin/addr2line"
+      - "/home/farish/.cargo/bin/addr2line"
+      - "/home/farish/.local/bin/addr2line"
+      - "/home/farish/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/tapi"
+      - "/home/farish/.deno/bin/tapi"
+      - "/home/farish/.cargo/bin/tapi"
+      - "/home/farish/.local/bin/tapi"
+      - "/home/farish/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/gcc-ar-16.2"
+      - "/home/farish/.deno/bin/gcc-ar-16.2"
+      - "/home/farish/.cargo/bin/gcc-ar-16.2"
+      - "/home/farish/.local/bin/gcc-ar-16.2"
+      - "/home/farish/bin/gcc-ar-16.2"
+      - "/usr/local/bin/gcc-ar-16.2"
+      - "/usr/bin/gcc-ar-16.2"
+      - "/usr/lib64/ccache/gcc-ar-16"
+      - "/home/farish/.deno/bin/gcc-ar-16"
+      - "/home/farish/.cargo/bin/gcc-ar-16"
+      - "/home/farish/.local/bin/gcc-ar-16"
+      - "/home/farish/bin/gcc-ar-16"
+      - "/usr/local/bin/gcc-ar-16"
+      - "/usr/bin/gcc-ar-16"
+      - "/usr/lib64/ccache/gcc-ar16"
+      - "/home/farish/.deno/bin/gcc-ar16"
+      - "/home/farish/.cargo/bin/gcc-ar16"
+      - "/home/farish/.local/bin/gcc-ar16"
+      - "/home/farish/bin/gcc-ar16"
+      - "/usr/local/bin/gcc-ar16"
+      - "/usr/bin/gcc-ar16"
+      - "/usr/lib64/ccache/gcc-ar"
+      - "/home/farish/.deno/bin/gcc-ar"
+      - "/home/farish/.cargo/bin/gcc-ar"
+      - "/home/farish/.local/bin/gcc-ar"
+      - "/home/farish/bin/gcc-ar"
+      - "/usr/local/bin/gcc-ar"
+    found: "/usr/bin/gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/gcc-ranlib-16.2"
+      - "/home/farish/.deno/bin/gcc-ranlib-16.2"
+      - "/home/farish/.cargo/bin/gcc-ranlib-16.2"
+      - "/home/farish/.local/bin/gcc-ranlib-16.2"
+      - "/home/farish/bin/gcc-ranlib-16.2"
+      - "/usr/local/bin/gcc-ranlib-16.2"
+      - "/usr/bin/gcc-ranlib-16.2"
+      - "/usr/lib64/ccache/gcc-ranlib-16"
+      - "/home/farish/.deno/bin/gcc-ranlib-16"
+      - "/home/farish/.cargo/bin/gcc-ranlib-16"
+      - "/home/farish/.local/bin/gcc-ranlib-16"
+      - "/home/farish/bin/gcc-ranlib-16"
+      - "/usr/local/bin/gcc-ranlib-16"
+      - "/usr/bin/gcc-ranlib-16"
+      - "/usr/lib64/ccache/gcc-ranlib16"
+      - "/home/farish/.deno/bin/gcc-ranlib16"
+      - "/home/farish/.cargo/bin/gcc-ranlib16"
+      - "/home/farish/.local/bin/gcc-ranlib16"
+      - "/home/farish/bin/gcc-ranlib16"
+      - "/usr/local/bin/gcc-ranlib16"
+      - "/usr/bin/gcc-ranlib16"
+      - "/usr/lib64/ccache/gcc-ranlib"
+      - "/home/farish/.deno/bin/gcc-ranlib"
+      - "/home/farish/.cargo/bin/gcc-ranlib"
+      - "/home/farish/.local/bin/gcc-ranlib"
+      - "/home/farish/bin/gcc-ranlib"
+      - "/usr/local/bin/gcc-ranlib"
+    found: "/usr/bin/gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:115 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:64 (_cmake_find_compiler_path)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc"
+    candidate_directories:
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/home/farish/.deno/bin/gcc"
+      - "/home/farish/.cargo/bin/gcc"
+      - "/home/farish/.local/bin/gcc"
+      - "/home/farish/bin/gcc"
+    found: "/usr/lib64/ccache/gcc"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1296 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:11 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+      Copyright (C) 2026 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:268 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-"
+      - "gcc-ar-"
+      - "gcc-ar"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/gcc-ar-"
+      - "/home/farish/.deno/bin/gcc-ar-"
+      - "/home/farish/.cargo/bin/gcc-ar-"
+      - "/home/farish/.local/bin/gcc-ar-"
+      - "/home/farish/bin/gcc-ar-"
+      - "/usr/local/bin/gcc-ar-"
+      - "/usr/bin/gcc-ar-"
+      - "/usr/lib64/ccache/gcc-ar-"
+      - "/home/farish/.deno/bin/gcc-ar-"
+      - "/home/farish/.cargo/bin/gcc-ar-"
+      - "/home/farish/.local/bin/gcc-ar-"
+      - "/home/farish/bin/gcc-ar-"
+      - "/usr/local/bin/gcc-ar-"
+      - "/usr/bin/gcc-ar-"
+      - "/usr/lib64/ccache/gcc-ar"
+      - "/home/farish/.deno/bin/gcc-ar"
+      - "/home/farish/.cargo/bin/gcc-ar"
+      - "/home/farish/.local/bin/gcc-ar"
+      - "/home/farish/bin/gcc-ar"
+      - "/usr/local/bin/gcc-ar"
+    found: "/usr/bin/gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:268 (include)"
+      - "CMakeLists.txt:11 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-"
+      - "gcc-ranlib-"
+      - "gcc-ranlib"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/lib64/ccache/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+    searched_directories:
+      - "/usr/lib64/ccache/gcc-ranlib-"
+      - "/home/farish/.deno/bin/gcc-ranlib-"
+      - "/home/farish/.cargo/bin/gcc-ranlib-"
+      - "/home/farish/.local/bin/gcc-ranlib-"
+      - "/home/farish/bin/gcc-ranlib-"
+      - "/usr/local/bin/gcc-ranlib-"
+      - "/usr/bin/gcc-ranlib-"
+      - "/usr/lib64/ccache/gcc-ranlib-"
+      - "/home/farish/.deno/bin/gcc-ranlib-"
+      - "/home/farish/.cargo/bin/gcc-ranlib-"
+      - "/home/farish/.local/bin/gcc-ranlib-"
+      - "/home/farish/bin/gcc-ranlib-"
+      - "/usr/local/bin/gcc-ranlib-"
+      - "/usr/bin/gcc-ranlib-"
+      - "/usr/lib64/ccache/gcc-ranlib"
+      - "/home/farish/.deno/bin/gcc-ranlib"
+      - "/home/farish/.cargo/bin/gcc-ranlib"
+      - "/home/farish/.local/bin/gcc-ranlib"
+      - "/home/farish/bin/gcc-ranlib"
+      - "/usr/local/bin/gcc-ranlib"
+    found: "/usr/bin/gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:11 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y"
+      binary: "/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+      CROSS_COMPILER_PREFIX: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_4d209
+        [1/2] /usr/bin/ccache /usr/lib64/ccache/gcc --sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y   -v -o CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-plugin --enable-initfini-array --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20261029/obj-x86_64-redhat-linux/isl-install --enable-gnu-indirect-function --enable-multilib --with-linker-hash-style=gnu --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC) 
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '--sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y' '-v' '-c' '-o' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_4d209.dir/'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/cc1 -quiet -v -isysroot /home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_4d209.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -fdiagnostics-color=always -o /tmp/cczbeWME.s
+        GNU C23 (GCC) version 16.2.1 20261029 (Red Hat 16.2.1-3) (x86_64-redhat-linux)
+        	compiled by GNU C version 16.2.1 20261029 (Red Hat 16.2.1-3), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y/usr/local/include"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/../../../../x86_64-redhat-linux/include"
+        ignoring nonexistent directory "/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y/usr/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-redhat-linux/16/include
+        End of search list.
+        Compiler executable checksum: d1619b6ceeb2b9790dd96e4a0319d480
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '--sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y' '-v' '-c' '-o' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_4d209.dir/'
+         as -v --64 -o CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj /tmp/cczbeWME.s
+        GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '--sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y' '-v' '-c' '-o' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.'
+        [2/2] : && /usr/bin/ccache /usr/bin/cmake -E rm -f libcmTC_4d209.a && /usr/bin/ccache /usr/bin/ar qc libcmTC_4d209.a  CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj && /usr/bin/ccache /usr/bin/ranlib libcmTC_4d209.a && :
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:11 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-redhat-linux/16/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/16/include] ==> [/usr/lib/gcc/x86_64-redhat-linux/16/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-redhat-linux/16/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:11 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/ninja-build -v cmTC_4d209]
+        ignore line: [[1/2] /usr/bin/ccache /usr/lib64/ccache/gcc --sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y   -v -o CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-plugin --enable-initfini-array --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20261029/obj-x86_64-redhat-linux/isl-install --enable-gnu-indirect-function --enable-multilib --with-linker-hash-style=gnu --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '--sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y' '-v' '-c' '-o' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_4d209.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/cc1 -quiet -v -isysroot /home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_4d209.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -fdiagnostics-color=always -o /tmp/cczbeWME.s]
+        ignore line: [GNU C23 (GCC) version 16.2.1 20261029 (Red Hat 16.2.1-3) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 16.2.1 20261029 (Red Hat 16.2.1-3)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/../../../../x86_64-redhat-linux/include"]
+        ignore line: [ignoring nonexistent directory "/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y/usr/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/16/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: d1619b6ceeb2b9790dd96e4a0319d480]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '--sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y' '-v' '-c' '-o' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_4d209.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj /tmp/cczbeWME.s]
+        ignore line: [GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '--sysroot=/home/farish/Documents/sel4-projects/schamiros/kernel/build/CMakeFiles/CMakeScratch/TryCompile-koDF4Y' '-v' '-c' '-o' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.']
+        ignore line: [[2/2] : && /usr/bin/ccache /usr/bin/cmake -E rm -f libcmTC_4d209.a && /usr/bin/ccache /usr/bin/ar qc libcmTC_4d209.a  CMakeFiles/cmTC_4d209.dir/CMakeCCompilerABI.c.obj && /usr/bin/ccache /usr/bin/ranlib libcmTC_4d209.a && :]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:14 (find_file)"
+    mode: "file"
+    variable: "KERNEL_HELPERS_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "helpers.cmake"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/helpers.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/helpers.cmake"
+      - "/home/farish/.deno/bin/helpers.cmake"
+      - "/home/farish/.cargo/bin/helpers.cmake"
+      - "/home/farish/.local/bin/helpers.cmake"
+      - "/home/farish/bin/helpers.cmake"
+      - "/usr/lib64/ccache/helpers.cmake"
+      - "/usr/local/bin/helpers.cmake"
+      - "/usr/bin/helpers.cmake"
+      - "/include/helpers.cmake"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/helpers.cmake"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:22 (RequireTool)"
+    mode: "file"
+    variable: "KERNEL_FLAGS_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "flags.cmake"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/flags.cmake"
+      - "/home/farish/.deno/bin/flags.cmake"
+      - "/home/farish/.cargo/bin/flags.cmake"
+      - "/home/farish/.local/bin/flags.cmake"
+      - "/home/farish/bin/flags.cmake"
+      - "/usr/lib64/ccache/flags.cmake"
+      - "/usr/local/bin/flags.cmake"
+      - "/usr/bin/flags.cmake"
+      - "/include/flags.cmake"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/flags.cmake"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/flags.cmake"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:32 (RequireTool)"
+    mode: "file"
+    variable: "CPP_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cpp_gen.sh"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/cpp_gen.sh"
+      - "/home/farish/.deno/bin/cpp_gen.sh"
+      - "/home/farish/.cargo/bin/cpp_gen.sh"
+      - "/home/farish/.local/bin/cpp_gen.sh"
+      - "/home/farish/bin/cpp_gen.sh"
+      - "/usr/lib64/ccache/cpp_gen.sh"
+      - "/usr/local/bin/cpp_gen.sh"
+      - "/usr/bin/cpp_gen.sh"
+      - "/include/cpp_gen.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/cpp_gen.sh"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/cpp_gen.sh"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:33 (RequireTool)"
+    mode: "file"
+    variable: "CIRCULAR_INCLUDES"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "circular_includes.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/circular_includes.py"
+      - "/home/farish/.deno/bin/circular_includes.py"
+      - "/home/farish/.cargo/bin/circular_includes.py"
+      - "/home/farish/.local/bin/circular_includes.py"
+      - "/home/farish/bin/circular_includes.py"
+      - "/usr/lib64/ccache/circular_includes.py"
+      - "/usr/local/bin/circular_includes.py"
+      - "/usr/bin/circular_includes.py"
+      - "/include/circular_includes.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/circular_includes.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/circular_includes.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:34 (RequireTool)"
+    mode: "file"
+    variable: "CONFIG_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "config_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/config_gen.py"
+      - "/home/farish/.deno/bin/config_gen.py"
+      - "/home/farish/.cargo/bin/config_gen.py"
+      - "/home/farish/.local/bin/config_gen.py"
+      - "/home/farish/bin/config_gen.py"
+      - "/usr/lib64/ccache/config_gen.py"
+      - "/usr/local/bin/config_gen.py"
+      - "/usr/bin/config_gen.py"
+      - "/include/config_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/config_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/config_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:35 (RequireTool)"
+    mode: "file"
+    variable: "BF_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "bitfield_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/bitfield_gen.py"
+      - "/home/farish/.deno/bin/bitfield_gen.py"
+      - "/home/farish/.cargo/bin/bitfield_gen.py"
+      - "/home/farish/.local/bin/bitfield_gen.py"
+      - "/home/farish/bin/bitfield_gen.py"
+      - "/usr/lib64/ccache/bitfield_gen.py"
+      - "/usr/local/bin/bitfield_gen.py"
+      - "/usr/bin/bitfield_gen.py"
+      - "/include/bitfield_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/bitfield_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/bitfield_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:36 (RequireTool)"
+    mode: "file"
+    variable: "HARDWARE_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "hardware_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/hardware_gen.py"
+      - "/home/farish/.deno/bin/hardware_gen.py"
+      - "/home/farish/.cargo/bin/hardware_gen.py"
+      - "/home/farish/.local/bin/hardware_gen.py"
+      - "/home/farish/bin/hardware_gen.py"
+      - "/usr/lib64/ccache/hardware_gen.py"
+      - "/usr/local/bin/hardware_gen.py"
+      - "/usr/bin/hardware_gen.py"
+      - "/include/hardware_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/hardware_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/hardware_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:37 (RequireTool)"
+    mode: "file"
+    variable: "INVOCATION_ID_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "invocation_header_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/invocation_header_gen.py"
+      - "/home/farish/.deno/bin/invocation_header_gen.py"
+      - "/home/farish/.cargo/bin/invocation_header_gen.py"
+      - "/home/farish/.local/bin/invocation_header_gen.py"
+      - "/home/farish/bin/invocation_header_gen.py"
+      - "/usr/lib64/ccache/invocation_header_gen.py"
+      - "/usr/local/bin/invocation_header_gen.py"
+      - "/usr/bin/invocation_header_gen.py"
+      - "/include/invocation_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/invocation_header_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/invocation_header_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:38 (RequireTool)"
+    mode: "file"
+    variable: "INVOCATION_JSON_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "invocation_json_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/invocation_json_gen.py"
+      - "/home/farish/.deno/bin/invocation_json_gen.py"
+      - "/home/farish/.cargo/bin/invocation_json_gen.py"
+      - "/home/farish/.local/bin/invocation_json_gen.py"
+      - "/home/farish/bin/invocation_json_gen.py"
+      - "/usr/lib64/ccache/invocation_json_gen.py"
+      - "/usr/local/bin/invocation_json_gen.py"
+      - "/usr/bin/invocation_json_gen.py"
+      - "/include/invocation_json_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/invocation_json_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/invocation_json_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:39 (RequireTool)"
+    mode: "file"
+    variable: "SYSCALL_ID_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "syscall_header_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/syscall_header_gen.py"
+      - "/home/farish/.deno/bin/syscall_header_gen.py"
+      - "/home/farish/.cargo/bin/syscall_header_gen.py"
+      - "/home/farish/.local/bin/syscall_header_gen.py"
+      - "/home/farish/bin/syscall_header_gen.py"
+      - "/usr/lib64/ccache/syscall_header_gen.py"
+      - "/usr/local/bin/syscall_header_gen.py"
+      - "/usr/bin/syscall_header_gen.py"
+      - "/include/syscall_header_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/syscall_header_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/syscall_header_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "CMakeLists.txt:19 (RequireFile)"
+      - "CMakeLists.txt:40 (RequireTool)"
+    mode: "file"
+    variable: "XMLLINT_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "xmllint.sh"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/xmllint.sh"
+      - "/home/farish/.deno/bin/xmllint.sh"
+      - "/home/farish/.cargo/bin/xmllint.sh"
+      - "/home/farish/.local/bin/xmllint.sh"
+      - "/home/farish/bin/xmllint.sh"
+      - "/usr/lib64/ccache/xmllint.sh"
+      - "/usr/local/bin/xmllint.sh"
+      - "/usr/bin/xmllint.sh"
+      - "/include/xmllint.sh"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/xmllint.sh"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/tools/xmllint.sh"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "config.cmake:19 (find_file)"
+      - "CMakeLists.txt:43 (include)"
+    mode: "file"
+    variable: "UMM_TYPES"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "umm_types.txt"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/umm_types.txt"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/umm_types.txt"
+      - "/home/farish/.deno/bin/umm_types.txt"
+      - "/home/farish/.cargo/bin/umm_types.txt"
+      - "/home/farish/.local/bin/umm_types.txt"
+      - "/home/farish/bin/umm_types.txt"
+      - "/usr/lib64/ccache/umm_types.txt"
+      - "/usr/local/bin/umm_types.txt"
+      - "/usr/bin/umm_types.txt"
+      - "/include/umm_types.txt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "tools/helpers.cmake:20 (find_file)"
+      - "libsel4/CMakeLists.txt:60 (RequireFile)"
+    mode: "file"
+    variable: "SYSCALL_STUB_GEN_PATH"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "syscall_stub_gen.py"
+    candidate_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/tools/"
+      - "/home/farish/.deno/bin/"
+      - "/home/farish/.cargo/bin/"
+      - "/home/farish/.local/bin/"
+      - "/home/farish/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/include/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/tools/"
+    searched_directories:
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.deno/bin/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.cargo/bin/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/.local/bin/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/bin/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/lib64/ccache/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/local/bin/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/usr/bin/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/include/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/build/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/tools/syscall_stub_gen.py"
+      - "/home/farish/.deno/bin/syscall_stub_gen.py"
+      - "/home/farish/.cargo/bin/syscall_stub_gen.py"
+      - "/home/farish/.local/bin/syscall_stub_gen.py"
+      - "/home/farish/bin/syscall_stub_gen.py"
+      - "/usr/lib64/ccache/syscall_stub_gen.py"
+      - "/usr/local/bin/syscall_stub_gen.py"
+      - "/usr/bin/syscall_stub_gen.py"
+      - "/include/syscall_stub_gen.py"
+      - "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/syscall_stub_gen.py"
+    found: "/home/farish/Documents/sel4-projects/schamiros/kernel/sel4/libsel4/tools/syscall_stub_gen.py"
+    search_context:
+      ENV{PATH}:
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.deno/bin"
+        - "/home/farish/.cargo/bin"
+        - "/home/farish/.local/bin"
+        - "/home/farish/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/include"
+      CMAKE_SYSROOT: "/home/farish/Documents/sel4-projects/schamiros/kernel/build"
+...

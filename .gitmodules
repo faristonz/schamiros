@@ -1,0 +1,3 @@
+[submodule "kernel/sel4"]
+	path = kernel/sel4
+	url = https://github.com/seL4/seL4.git
