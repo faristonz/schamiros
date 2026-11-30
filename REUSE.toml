@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "seL4"
+SPDX-PackageSupplier = "seL4 team <support@sel4.systems>"
+SPDX-PackageDownloadLocation = "http://sel4.systems"
+
+[[annotations]]
+path = ["Cargo.lock", "support/**.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2023, Colias Group, LLC"
+SPDX-License-Identifier = "BSD-2-Clause"

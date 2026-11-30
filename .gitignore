@@ -1,0 +1,15 @@
+#
+# SPDX-FileCopyrightText: 2023, Colias Group, LLC
+# SPDX-FileCopyrightText: 2026 Fariston
+#
+# SPDX-License-Identifier: BSD-2-Clause
+#
+
+
+/target/
+/build/
+/kernel/build/
+/kernel/install/
+/build-debug/
+/kernel/build-debug/
+/kernel/install-debug/

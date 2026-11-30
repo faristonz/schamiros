@@ -1,6 +1,14 @@
-[package]
-name = "schamir"
-version = "0.1.0"
-edition = "2024"
+#
+# SPDX-FileCopyrightText: 2023, Colias Group, LLC
+# SPDX-FileCopyrightText: 2026 Fariston
+#
+# SPDX-License-Identifier: BSD-2-Clause
+#
 
-[dependencies]
+[workspace]
+
+resolver = "3"
+
+members = [
+    "system/rt",
+]
