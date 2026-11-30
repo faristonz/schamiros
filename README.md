@@ -9,14 +9,14 @@ SchamirOS is a general-purpose operating system based on the seL4 microkernel. F
 
 The kernel is the formally verified seL4 for the x86-64 (X64) architecture, using the [X64_verified](https://github.com/seL4/seL4/blob/master/configs/X64_verified.cmake) configuration.
 
-# Dependencies
+## Dependencies
 As suggested at https://docs.sel4.systems/projects/buildsystem/host-dependencies.html, ensure that you have the necessary dependencies installed, such as Ninja, Python lxml, etc. You will also need:
 - qemu-system-x86_64 on a host with KVM support
 - objcopy (from the binutils package)
 - The Rust "nightly" toolchain, as specified in the `rust-toolchain.toml` file (automatically installed via `rustup`)
 
 
-# Building and Running
+## Building and Running
 To compile the specific kernel configuration for X64, run:
 ```sh
 cmake \
@@ -65,5 +65,5 @@ From there, you can proceed by running the `make` commands as needed—for examp
 
 I decided to use KVM because TCG does not implement PCID. None of this changes the kernel configuration.
 
-# License
+## License
 See the [LICENSE.md](LICENSE.md).
