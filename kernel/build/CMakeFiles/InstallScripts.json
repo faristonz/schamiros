@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/farish/Documents/sel4-projects/schamiros/kernel/build/cmake_install.cmake",
-		"/home/farish/Documents/sel4-projects/schamiros/kernel/build/libsel4/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
