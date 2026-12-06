@@ -17,6 +17,13 @@ As suggested at https://docs.sel4.systems/projects/buildsystem/host-dependencies
 
 
 ## Building and Running
+First, initialise the repository:
+```sh
+git clone https://github.com/faristonz/schamiros.git
+cd schamiros
+git submodule update --init --recursive
+```
+
 To compile the specific kernel configuration for X64, run:
 ```sh
 cmake \
@@ -53,13 +60,6 @@ SEL4_PREFIX="$PWD/kernel/install" cargo build
 ```
 
 Next, compile the userspace using `make userspace` for the x64 configuration, or `make userspace-debug` for the debug configuration. You can use `make all` to automate both steps :D, and then run `make run` to emulate it in QEMU.
-
-> Well, if you do not wish to build the kernel as described above, you can initialize the repository:
-```sh
-git clone https://github.com/faristonz/schamiros.git
-cd schamiros
-git submodule update --init --recursive
-```
 
 From there, you can proceed by running the `make` commands as needed—for example: `make all`.
 
