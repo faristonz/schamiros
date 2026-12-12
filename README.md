@@ -7,14 +7,13 @@
 # SchamirOS
 SchamirOS is a general-purpose operating system based on the seL4 microkernel. For now, it is intended for personal learning, but the goal is for it to evolve into a modern, secure, and efficient usable operating system.
 
-The kernel is the formally verified seL4 for the x86-64 (X64) architecture, using the [X64_verified](https://github.com/seL4/seL4/blob/master/configs/X64_verified.cmake) configuration.
+The kernel is formally verified seL4 for the x86-64 (X64) architecture, using the [X64_verified](https://github.com/seL4/seL4/blob/master/configs/X64_verified.cmake) configuration. -- this version has some limitations, from what I understand. See the reasons in [Reasons](#Reasons) why I did not use [X64_verified](https://github.com/seL4/seL4/blob/master/configs/X64_verified.cmake).
 
 ## Dependencies
 As suggested at https://docs.sel4.systems/projects/buildsystem/host-dependencies.html, ensure that you have the necessary dependencies installed, such as Ninja, Python lxml, etc. You will also need:
 - qemu-system-x86_64 on a host with KVM support
 - objcopy (from the binutils package)
 - The Rust "nightly" toolchain, as specified in the `rust-toolchain.toml` file (automatically installed via `rustup`)
-
 
 ## Building and Running
 First, initialise the repository:
@@ -32,12 +31,12 @@ cmake \
 -G Ninja \
 -C kernel/sel4/configs/X64_verified.cmake \
 -S kernel/sel4 \
--B kernel/build
+-B kernel/build-x64
 ```
 
 > as indicated in the project's own documentation; https://docs.sel4.systems/projects/buildsystem/standalone.html
 
-To compile the exact kernel configuration without formal verification—for the purpose of debugging—run:
+To compile the exact kernel configuration without formal verification, used in SchamirOS, run:
 ```sh
 cmake \
 -DCROSS_COMPILER_PREFIX= \
@@ -48,22 +47,26 @@ cmake \
 -DKernelX86MicroArch=nehalem -DKernelFSGSBase=inst -DKernelSupportPCID=ON \
 -DKernelMaxNumNodes=1 -DKernelFastpath=ON -DKernelRetypeFanOutLimit=256 \
 -DKernelNumDomains=16 -DKernelRootCNodeSizeBits=19 \
--DKernelMaxNumBootinfoUntypedCaps=50 \
--S kernel/sel4 -B kernel/build-debug
+-DKernelMaxNumBootinfoUntypedCaps=230 \
+-S kernel/sel4 -B kernel/build
 ```
 
-You can now install the artifacts using `make kernel` for the x64 configuration, or `make kernel-debug` for the debug configuration.
+You can now install the artifacts using `make kernel` for the configuration used by SchamirOS or `make kernel-x64` for the x64 configuration.
 
 This is also a good time to test the Rust build:
 ```sh
 SEL4_PREFIX="$PWD/kernel/install" cargo build
 ```
 
-Next, compile the userspace using `make userspace` for the x64 configuration, or `make userspace-debug` for the debug configuration. You can use `make all` to automate both steps :D, and then run `make run` to emulate it in QEMU.
+Then compile the userspace using `make userspace` for the configuration used by SchamirOS or `make userspace-x64` for the x64 configuration. You can use `make all` to automate both steps :D, and then run `make run` to emulate it in QEMU.
 
-From there, you can proceed by running the `make` commands as needed—for example: `make all`.
+From there, you can proceed by running the `make` commands as needed, for example: `make all`.
 
-I decided to use KVM because TCG does not implement PCID. None of this changes the kernel configuration.
+## Reasons
+- I decided to use KVM because TCG does not implement PCID. (This does not change the kernel configuration).
+
+- `X64_verified.cmake` sets `KernelMaxNumBootinfoUntypedCaps=50`, which is insufficient for the fragmented pc99/QEMU physical address map. Untyped devices exhaust available slots before untyped ones in RAM can be created, leaving the root task without memory to allocate kernel objects.
+Workaround: I increased the limit to 230 (default), but it falls outside the verified configuration.
 
 ## License
 See the [LICENSE.md](LICENSE.md).
