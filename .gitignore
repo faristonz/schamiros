@@ -13,3 +13,5 @@
 /build-x64/
 /kernel/build-x64/
 /kernel/install-x64/
+/examples/address-space/target/
+/examples/schamir-x64/target/
