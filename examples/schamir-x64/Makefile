@@ -1,6 +1,6 @@
 APP_CRATE := schamir-x64
 
-include ../../buildsystem/Makefile.verif
+include ../../mk/x64.mk
 
 #APP_CRATE := schamir-x64
 

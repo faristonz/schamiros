@@ -7,35 +7,35 @@
 .PHONY: all kernel userspace run clean
 
 all:
-	$(MAKE) -C buildsystem all -f Makefile
+	$(MAKE) -C mk all -f schamir.mk
 
 kernel:
-	$(MAKE) -C buildsystem kernel -f Makefile
+	$(MAKE) -C mk kernel -f schamir.mk
 
 userspace:
-	$(MAKE) -C buildsystem userspace -f Makefile
+	$(MAKE) -C mk userspace -f schamir.mk
 
 run:
-	$(MAKE) -C buildsystem run -f Makefile
+	$(MAKE) -C mk run -f schamir.mk
 
 clean:
-	$(MAKE) -C buildsystem clean -f Makefile
+	$(MAKE) -C mk clean -f schamir.mk
 
 
 # For X64
 .PHONY: all-x64 kernel-x64 userspace-x64 run-x64 clean-x64
 
 all-x64:
-	$(MAKE) -C buildsystem all-x64 -f Makefile.verif
+	$(MAKE) -C mk all-x64 -f x64.mk
 
 kernel-x64:
-	$(MAKE) -C buildsystem kernel-x64 -f Makefile.verif
+	$(MAKE) -C mk kernel-x64 -f x64.mk
 
 userspace-x64:
-	$(MAKE) -C buildsystem userspace-x64 -f Makefile.verif
+	$(MAKE) -C mk userspace-x64 -f x64.mk
 
 run-x64:
-	$(MAKE) -C buildsystem run-x64 -f Makefile.verif
+	$(MAKE) -C mk run-x64 -f x64.mk
 
 clean-x64:
-	$(MAKE) -C buildsystem clean-x64 -f Makefile.verif
+	$(MAKE) -C mk clean-x64 -f x64.mk
