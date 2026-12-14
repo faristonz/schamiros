@@ -4,7 +4,8 @@
 # SPDX-License-Identifier: BSD-2-Clause
 #
 
-ROOT := $(abspath ..)
+SYSTEMBUILD_DIR := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
+ROOT := $(abspath $(SYSTEMBUILD_DIR)/..)
 
 BUILD := $(ROOT)/build
 KERNEL_BUILD := $(ROOT)/kernel/build
@@ -12,18 +13,18 @@ SEL4_PREFIX := $(ROOT)/kernel/install
 
 TARGET := $(ROOT)/support/targets/x86_64-sel4.json
 
-APP_CRATE ?= schamir
-APP := $(BUILD)/$(APP_CRATE).elf
+QEMU ?= qemu-system-x86_64
+OBJCOPY ?= objcopy
 
 KERNEL := $(SEL4_PREFIX)/bin/kernel.elf
 KERNEL32 := $(BUILD)/kernel32.elf
 
-CARGO_TARGET_DIR := $(BUILD)/target
-CARGO_PROFILE := debug
-APP_BIN := $(CARGO_TARGET_DIR)/x86_64-sel4/$(CARGO_PROFILE)/$(APP_CRATE).elf
+#APP_CRATE ?= serial
+APP_CRATE ?= schamir
+APP := $(BUILD)/$(APP_CRATE).elf
 
-QEMU ?= qemu-system-x86_64
-OBJCOPY ?= objcopy
+CARGO_TARGET_DIR := $(BUILD)/target
+APP_BIN := $(CARGO_TARGET_DIR)/x86_64-sel4/debug/$(APP_CRATE).elf
 
 .PHONY: all kernel userspace run clean
 
@@ -56,4 +57,3 @@ run: userspace $(KERNEL32)
 
 clean:
 	rm -rf $(BUILD)
-

@@ -7,35 +7,35 @@
 .PHONY: all kernel userspace run clean
 
 all:
-	$(MAKE) -C systembuild all
+	$(MAKE) -C buildsystem all -f Makefile
 
 kernel:
-	$(MAKE) -C systembuild kernel
+	$(MAKE) -C buildsystem kernel -f Makefile
 
 userspace:
-	$(MAKE) -C systembuild userspace
+	$(MAKE) -C buildsystem userspace -f Makefile
 
 run:
-	$(MAKE) -C systembuild run
+	$(MAKE) -C buildsystem run -f Makefile
 
 clean:
-	$(MAKE) -C systembuild clean
+	$(MAKE) -C buildsystem clean -f Makefile
 
 
-# For debug
-.PHONY: all-debug kernel-debug userspace-debug run-debug clean-debug
+# For X64
+.PHONY: all-x64 kernel-x64 userspace-x64 run-x64 clean-x64
 
-all-debug:
-	$(MAKE) -C systembuild all-debug -f Makefile.debug
+all-x64:
+	$(MAKE) -C buildsystem all-x64 -f Makefile.verif
 
-kernel-debug:
-	$(MAKE) -C systembuild kernel-debug -f Makefile.debug
+kernel-x64:
+	$(MAKE) -C buildsystem kernel-x64 -f Makefile.verif
 
-userspace-debug:
-	$(MAKE) -C systembuild userspace-debug -f Makefile.debug
+userspace-x64:
+	$(MAKE) -C buildsystem userspace-x64 -f Makefile.verif
 
-run-debug:
-	$(MAKE) -C systembuild run-debug -f Makefile.debug
+run-x64:
+	$(MAKE) -C buildsystem run-x64 -f Makefile.verif
 
-clean-debug:
-	$(MAKE) -C systembuild clean-debug -f Makefile.debug
+clean-x64:
+	$(MAKE) -C buildsystem clean-x64 -f Makefile.verif

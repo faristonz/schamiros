@@ -10,6 +10,6 @@
 /build/
 /kernel/build/
 /kernel/install/
-/build-debug/
-/kernel/build-debug/
-/kernel/install-debug/
+/build-x64/
+/kernel/build-x64/
+/kernel/install-x64/
