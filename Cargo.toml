@@ -10,7 +10,7 @@
 resolver = "3"
 
 members = [
-    "system/rt",
+    "libs", "system",
     "examples/address-space",
     "examples/schamir-x64"
 ]
